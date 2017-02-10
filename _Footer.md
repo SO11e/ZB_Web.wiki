@@ -1,0 +1,1 @@
+© Avans Informatica SO11e 2017
