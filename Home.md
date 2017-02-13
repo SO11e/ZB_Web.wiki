@@ -1,3 +1,3 @@
 Welcome to the ZB_Web wiki!
 
-Huidige status van de website: <status>
+Op deze wiki is de technische documentatie van de website te vinden.
