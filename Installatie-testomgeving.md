@@ -26,6 +26,6 @@ Het is aangeraden om IntelliJ IDEA/PHPStorm te gebruiken en de PHP plugin te ins
 
 ### cURL error 60: SSL certificate problem: unable to get local issuer certificate (see http://curl.haxx.se/libcurl/c/libcurl-errors.html)
 Dit schijnt een Windows+XAMPP issue te zijn. We roepen de API aan via HTTPS en de curl mod voor PHP/Apache(je webserver) mist op Windows een certificaat. Je lost dit als volgt op:
-1. Download [dit bestand](http://curl.haxx.se/ca/cacert.pem) en plaats deze in de volgende map: [xampp map]\php\data, waar [xampp map] de locatie is waar je XAMPP hebt geinstalleerd (meestal gewoon C:\xampp).
-2. Op het php.ini bestand in de [xampp map]\php\ map en zoek de volgende regel: `; curl.cainfo =`. Verander deze regel in: `curl.cainfo = "[xampp map]\php\data\cacert.pem"`
+1. Download [dit bestand](http://curl.haxx.se/ca/cacert.pem) en plaats deze in de volgende map: `[xampp map]\php\data`, waar [xampp map] de locatie is waar je XAMPP hebt geinstalleerd (meestal gewoon C:\xampp).
+2. Op het php.ini bestand in de `[xampp map]\php\` map en zoek de volgende regel: `;curl.cainfo =`. Verander deze regel in: `curl.cainfo = "[xampp map]\php\data\cacert.pem"`
 3. Start/herstart je php webserver. Het probleem zou nu opgelost moeten zijn.
